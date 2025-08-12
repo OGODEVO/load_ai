@@ -1,0 +1,16 @@
+[tool.poetry]
+name = "grok-load-balancer"
+version = "0.1.0"
+description = "An AI-based load balancer using grok-4-0709."
+authors = ["Your Name <you@example.com>"]
+
+[tool.poetry.dependencies]
+python = ">=3.8,<4.0"
+langchain = "^0.2.11"
+python-dotenv = "^1.0.1"
+requests = "^2.32.3"
+flask = "^3.0.3"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"

@@ -1,0 +1,3 @@
+2025-08-12 14:25:58,095 - INFO - Generated 100 requests.
+2025-08-12 14:25:58,100 - INFO - Node status: {'127.0.0.1:8080': 97.98439371993337, '127.0.0.1:8081': 27.137839679853613, '127.0.0.1:8082': 54.171931594410395, '127.0.0.1:8083': 25.46001532610529, '127.0.0.1:8084': 67.86499416050638}
+2025-08-12 14:25:58,209 - ERROR - An unexpected error occurred: Error code: 401 - {'error': {'message': 'Incorrect API key provided: YOUR_API*****HERE. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
